@@ -61,7 +61,7 @@ export interface Profile {
   summary: string;
   email: string;
   location?: string;
-  links: Record<'github' | 'linkedin' | 'codepen' | 'tableau' | 'freecodecamp' | 'resumePdf' | 'resumeDocx' | 'classicSite', string>;
+  links: Record<'github' | 'linkedin' | 'codepen' | 'tableau' | 'freecodecamp' | 'resumePdf' | 'resumeDocx' | 'classicSite' | 'arcade' | 'itch', string>;
 }
 
 export interface SkillGroup { group: string; items: string[] }

@@ -21,8 +21,8 @@ test('every project has a unique id, a place to read about it, and real screensh
 
 test('every world has room for all of its projects', () => {
   const count = (c: string) => projects.filter((p) => p.category === c).length;
-  // GameShelf: 4 boxes per board, 2 boards.
-  assert.ok(count('games') <= 8, `${count('games')} games`);
+  // GameShelf: 5 boxes per board, 2 boards.
+  assert.ok(count('games') <= 10, `${count('games')} games`);
   assert.ok(count('software') <= BILLBOARD_SPOTS.length, `${count('software')} software projects`);
   // Data science: each project names a site that exists.
   const src = readFileSync(new URL('../src/worlds/data-science/ProjectSites.tsx', import.meta.url), 'utf8');

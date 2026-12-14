@@ -22,7 +22,7 @@ const SHELF_LEN = FURNITURE.shelf.maxZ - FURNITURE.shelf.minZ;
 const BOARDS = [0.06, 0.48, 0.9, 1.32, 1.86];
 /** Games fill the upper board first, then the one below it. */
 const GAME_BOARDS = [BOARDS[3], BOARDS[2]];
-const PER_BOARD = 4;
+const PER_BOARD = 5;
 /** Where a box ends up when it goes into the console. */
 export const CONSOLE_SLOT = new Vector3(TV.x - 0.2, 0.3, -2.25);
 

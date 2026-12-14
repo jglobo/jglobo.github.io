@@ -43,7 +43,7 @@ export function seoContent(root = 'src/content'): Plugin {
       <h2>Education</h2><ul>${education.map((e) => `<li>${esc(e.institution)}: ${esc(e.credential)} (${esc(e.when)})</li>`).join('')}</ul>
       <h2>Skills</h2><ul>${skills.map((s) => `<li>${esc(s.group)}: ${esc(s.items.join(', '))}</li>`).join('')}</ul>
       <h2>Contact</h2>
-      <p><a href="mailto:${esc(profile.email)}">${esc(profile.email)}</a> · <a href="${esc(profile.links.github)}">GitHub</a> · <a href="${esc(profile.links.linkedin)}">LinkedIn</a> · <a href="${esc(profile.links.resumePdf)}">Resume (PDF)</a> · <a href="${esc(profile.links.classicSite)}">Classic site</a></p>`;
+      <p><a href="mailto:${esc(profile.email)}">${esc(profile.email)}</a> · <a href="${esc(profile.links.github)}">GitHub</a> · <a href="${esc(profile.links.linkedin)}">LinkedIn</a> · <a href="${esc(profile.links.arcade)}">LoboLegion Arcade</a> · <a href="${esc(profile.links.itch)}">itch.io</a> · <a href="${esc(profile.links.resumePdf)}">Resume (PDF)</a> · <a href="${esc(profile.links.classicSite)}">Classic site</a></p>`;
       const jsonLd = {
         '@context': 'https://schema.org',
         '@type': 'Person',
@@ -51,7 +51,7 @@ export function seoContent(root = 'src/content'): Plugin {
         jobTitle: profile.title,
         description: profile.tagline,
         url: 'https://jglobo.github.io/',
-        sameAs: [profile.links.github, profile.links.linkedin],
+        sameAs: [profile.links.github, profile.links.linkedin, profile.links.arcade, profile.links.itch],
         knowsAbout: skills.flatMap((s) => s.items).slice(0, 20),
       };
       return html
