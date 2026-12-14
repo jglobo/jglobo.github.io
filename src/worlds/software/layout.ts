@@ -66,6 +66,7 @@ export const BILLBOARD_SPOTS = [
   { x: -44, z: 32, label: 'South billboard' },
   { x: 16, z: 44, label: 'Park billboard' },
   { x: -18, z: 46, label: 'Meadow billboard' },
+  { x: 50, z: 12, label: 'Ridge billboard' },
 ];
 export const BILLBOARD_POST_HALF = BILLBOARD.legX * BILLBOARD.scale;
 

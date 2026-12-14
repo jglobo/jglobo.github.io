@@ -90,6 +90,8 @@ function About() {
             <ExtLink href={assets.resumePdf} event="resume_opened" className="btn primary" newTab>Resume (PDF)</ExtLink>
             <ExtLink href={profile.links.github} event="github_clicked">GitHub ↗</ExtLink>
             <ExtLink href={profile.links.linkedin} event="contact_clicked">LinkedIn ↗</ExtLink>
+            <ExtLink href={profile.links.arcade} event="contact_clicked">LoboLegion Arcade ↗</ExtLink>
+            <ExtLink href={profile.links.itch} event="contact_clicked">itch.io ↗</ExtLink>
           </div>
         </div>
       </div>
@@ -113,6 +115,12 @@ function ProjectList({ category }: { category: ProjectCategory }) {
   return (
     <section>
       <h3>{title}</h3>
+      {category === 'games' && (
+        <p className="muted">
+          More of my games are on my own arcade, <ExtLink href={profile.links.arcade} event="contact_clicked">LoboLegion Arcade ↗</ExtLink>, and
+          on <ExtLink href={profile.links.itch} event="contact_clicked">itch.io ↗</ExtLink>.
+        </p>
+      )}
       <div className="project-list">
         {list.map((p) => (
           <article key={p.id} className={`project-card ${openId === p.id ? 'open' : ''}`}>
@@ -249,6 +257,14 @@ function ContactSection() {
         <ExtLink href={profile.links.linkedin} event="contact_clicked" className="contact-card">
           <span className="contact-kind">LinkedIn</span>
           <span>Jose Lobo</span>
+        </ExtLink>
+        <ExtLink href={profile.links.arcade} event="contact_clicked" className="contact-card">
+          <span className="contact-kind">Games</span>
+          <span>LoboLegion Arcade</span>
+        </ExtLink>
+        <ExtLink href={profile.links.itch} event="contact_clicked" className="contact-card">
+          <span className="contact-kind">itch.io</span>
+          <span>lobolegion.itch.io</span>
         </ExtLink>
         <ExtLink href={assets.resumePdf} event="resume_opened" className="contact-card" newTab>
           <span className="contact-kind">Resume</span>

@@ -1,0 +1,19 @@
+{
+  "id": "flip-stack",
+  "title": "Flip Stack",
+  "category": "games",
+  "shortDescription": "My 3D color-sort puzzle game, live on the Apple App Store.",
+  "description": "A 3D puzzle on iPhone, Mac and Apple Vision. Tap a tile to flip it and every tile stacked on top of it, and sort each color into a single stack. Every level has a par for three stars, with 100 levels plus a 100-level bonus mode and items to help when you're stuck. Free to play, published by my studio LoboLegion. It also plays in the browser on my LoboLegion arcade.",
+  "technologies": [
+    "iOS",
+    "macOS",
+    "visionOS",
+    "3D"
+  ],
+  "screenshots": [],
+  "demoUrl": "https://apps.apple.com/us/app/flip-stack-color-sort-puzzle/id6824664569",
+  "featured": true,
+  "order": 1,
+  "world": "games",
+  "boxColor": "#7b3fe4"
+}

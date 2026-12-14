@@ -1,0 +1,16 @@
+{
+  "id": "lobo-job-hunt",
+  "title": "LoboJobHunt",
+  "category": "software",
+  "shortDescription": "A job search site for job seekers: hundreds of thousands of openings from company career pages, refreshed daily.",
+  "description": "A job board for people looking for work. It searches hundreds of thousands of open jobs pulled straight from company career pages and refreshed every day. Filter by country and state, remote, hybrid or on-site, job type, date posted, industry and minimum pay, or tell it your education and years of experience to see the roles you qualify for.",
+  "technologies": [
+    "Web app",
+    "Vercel",
+    "OpenJobData"
+  ],
+  "screenshots": [],
+  "demoUrl": "https://lobojobhunt.vercel.app/",
+  "featured": true,
+  "world": "software"
+}
